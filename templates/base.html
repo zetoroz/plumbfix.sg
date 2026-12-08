@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="{{og_type}}">
+<meta property="og:site_name" content="{{brand}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:locale" content="en_SG">
+{{og_image}}
+<meta name="theme-color" content="{{theme_color}}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{fonts}}">
+<link rel="stylesheet" href="/assets/base.css?v={{v}}">
+<link rel="stylesheet" href="/assets/theme.css?v={{v}}">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{{jsonld}}</script>
+{{ga}}
+</head>
+<body class="{{body_class}}">
+<a class="skip" href="#main">Skip to content</a>
+{{header}}
+<main id="main">
+{{main}}
+</main>
+{{footer}}
+{{fab}}
+<script src="/assets/site.js?v={{v}}" defer></script>
+</body>
+</html>

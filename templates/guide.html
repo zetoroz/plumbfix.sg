@@ -1,0 +1,41 @@
+<article class="guide">
+  <header class="guide-head" data-hero>
+    <div class="wrap guide-head-in" data-enter>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a></nav>
+      <h1>{{title}}</h1>
+      <p class="guide-lead">{{lead}}</p>
+      <p class="guide-meta">Updated <time datetime="{{modified}}">{{modified_h}}</time><span aria-hidden="true">·</span>{{read_min}} min read</p>
+    </div>
+  </header>
+  <div class="wrap">
+    {{guide_photo}}
+    <div class="prose guide-body">
+{{body}}
+    </div>
+  </div>
+  <section class="guide-faq" aria-labelledby="guide-faq-h">
+    <div class="wrap">
+      <div class="guide-faq-in">
+        <h2 id="guide-faq-h">{{faq_heading}}</h2>
+        <div class="faq">{{faq_items}}</div>
+      </div>
+    </div>
+  </section>
+  <section class="guide-cta" aria-labelledby="guide-cta-h">
+    <div class="wrap">
+      <div class="guide-cta-in">
+        <div>
+          <h2 id="guide-cta-h">{{cta_title}}</h2>
+          <p>{{cta_text}}</p>
+        </div>
+        <a class="btn btn-wa" href="{{cta_href}}">{{icon_wa}}<span>{{cta_label}}</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="guide-related{{related_class}}" aria-labelledby="related-h">
+    <div class="wrap">
+      <h2 id="related-h">{{related_heading}}</h2>
+      <div class="guide-grid">{{related}}</div>
+    </div>
+  </section>
+</article>

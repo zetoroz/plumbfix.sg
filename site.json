@@ -1,0 +1,55 @@
+{
+  "brand": "PlumbFix",
+  "domain": "plumbfix.sg",
+  "url": "https://plumbfix.sg",
+  "wa": "6586115854",
+  "ga4": "",
+  "theme_color": "#ffffff",
+  "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wght@700&family=Figtree:wght@400;500;600&display=swap",
+  "faq_icon": "plus",
+  "fab_label": "WhatsApp us",
+  "fab_msg": "I need a plumber. My area is:",
+  "home_guides": 3,
+  "home": {
+    "title": "Plumber in Singapore with prices up front | PlumbFix",
+    "description": "Choked toilet, leaking pipe or water heater problem? See typical Singapore plumbing prices first, then send one WhatsApp message with a photo."
+  },
+  "guides_index": {
+    "title": "Plumbing cost guides for Singapore homes | PlumbFix",
+    "description": "Plain guides to what plumbing repairs cost in Singapore HDB flats and condos, and what changes the price.",
+    "h1": "Plumbing cost guides",
+    "intro": "What common plumbing jobs cost in Singapore, what pushes the price up, and what you can check yourself first."
+  },
+  "guide_cta": {
+    "title": "Want a price for your job?",
+    "text": "Send a photo of the problem and your area on WhatsApp. We will reply with a price range.",
+    "label": "Send a photo on WhatsApp"
+  },
+  "guide_faq_heading": "Common questions",
+  "related_heading": "More plumbing guides",
+  "guides_empty": "New plumbing guides are on the way. Check back soon.",
+  "llms_summary": "PlumbFix publishes typical Singapore prices for home plumbing repairs (choked toilets, floor traps, pipe leaks, taps and water heaters) and takes enquiries on WhatsApp. Prices are typical ranges, confirmed on quote.",
+  "faq": [
+    [
+      "How much does a plumber cost in Singapore?",
+      "Most small repairs, such as a choked toilet, a choked floor trap or a leaking exposed pipe, cost S$80 to S$250. Concealed pipe leaks and water heater replacements cost more. The price for your job is confirmed on quote."
+    ],
+    [
+      "Is there a charge just to come and look?",
+      "Ask before anyone comes over. Send a photo on WhatsApp first and we will tell you whether a visit or inspection fee applies to your job."
+    ],
+    [
+      "Do you work on HDB flats and condos?",
+      "Yes, both. For condos, check with your management office whether repair works need to be registered before the visit."
+    ],
+    [
+      "Do I need a licensed plumber?",
+      "In Singapore, work on the water supply pipes, from the meter to your taps and heater, must be done by a PUB-licensed plumber. Clearing a choke or changing a tap washer does not need one. If your job needs a licensed plumber, we will tell you."
+    ],
+    [
+      "What should I send on WhatsApp?",
+      "A photo or short video of the problem, your area, and when you are free. That is enough for us to give you a price range."
+    ]
+  ],
+  "og_image": "/assets/img/home-og.jpg"
+}

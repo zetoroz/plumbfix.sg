@@ -1,0 +1,112 @@
+/* Shared structure only. Every colour, face, size and shadow lives in theme.css.
+   Edit in lead-sites/engine/ and run sync-engine.sh. */
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased; }
+main { flex: 1 0 auto; }
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
+a { color: inherit; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+summary { cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+table { border-collapse: collapse; width: 100%; }
+
+.wrap { width: 100%; max-width: calc(var(--max) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+.i { width: 20px; height: 20px; flex: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.price, .num, td, th { font-variant-numeric: tabular-nums lining-nums; }
+
+.skip { position: absolute; left: var(--gutter); top: -200px; z-index: 200; padding: 12px 16px; }
+.skip:focus { top: 12px; }
+
+/* buttons: shape and press. Colours in theme. */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; text-decoration: none; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
+.btn .i { width: 20px; height: 20px; }
+
+/* header + menu */
+.site-header { position: relative; z-index: 60; }
+.header-in { display: flex; align-items: center; gap: 24px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; flex: none; }
+.brand-mark { width: 28px; height: 28px; }
+.menu { display: flex; align-items: center; gap: 32px; margin-left: auto; }
+.menu ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
+.menu-btn { display: none; flex: none; width: 44px; height: 44px; align-items: center; justify-content: center; margin-right: -10px; }
+.menu-btn .i { width: 24px; height: 24px; }
+.menu-btn .l1, .menu-btn .l2 { transform-origin: 12px 12px; transition: transform 200ms var(--ease, ease-out); }
+html[data-menu-open] .menu-btn .l1 { transform: translateY(5px) rotate(45deg); }
+html[data-menu-open] .menu-btn .l2 { transform: translateY(-5px) rotate(-45deg); }
+
+@media (max-width: 420px) { .header-in { gap: 8px; } }
+@media (max-width: 860px) {
+  .menu-btn { display: inline-flex; }
+  .header-cta { margin-left: auto; }
+  .menu { position: fixed; inset: var(--header-h) 0 0 0; z-index: 59; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 24px var(--gutter) 48px; overflow-y: auto; }
+  .menu ul { flex-direction: column; gap: 0; }
+  .menu li a { display: flex; align-items: center; min-height: 64px; }
+  html[data-menu-open] .menu { display: flex; }
+  html[data-menu-open] body { overflow: hidden; }
+}
+
+/* floating WhatsApp button: visible by default; with JS it waits until the hero scrolls away */
+.fab { position: fixed; z-index: 50; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px 0 18px; border-radius: 999px; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.fab .i { width: 24px; height: 24px; }
+.js .fab { transition: opacity 240ms var(--ease, ease-out), transform 240ms var(--ease, ease-out), visibility 0s linear 0s; }
+.js .fab:not([data-show]) { opacity: 0; transform: translateY(12px) scale(.96); visibility: hidden; pointer-events: none; transition: opacity 160ms ease-in, transform 160ms ease-in, visibility 0s linear 160ms; }
+html[data-menu-open] .fab { opacity: 0; visibility: hidden; }
+@media (max-width: 400px) { .fab { padding: 0 18px 0 16px; } }
+
+/* FAQ disclosure */
+.faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.faq-item .i-toggle { width: 24px; height: 24px; transition: transform 240ms var(--ease, ease-out); }
+.faq-item .i-plus .v { transform-origin: 12px 12px; transition: transform 200ms var(--ease, ease-out); }
+.faq-item[open] .i-plus .v { transform: scaleY(0); }
+.faq-item[open] .i-chevron { transform: rotate(180deg); }
+.faq-a { display: grid; grid-template-rows: 1fr; }
+.faq-a > div { overflow: hidden; }
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  .faq-item::details-content { height: 0; overflow: clip; transition: height 240ms var(--ease, ease-out), content-visibility 240ms allow-discrete; }
+  .faq-item[open]::details-content { height: auto; }
+}
+
+/* guide pieces */
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.guide-related.is-empty { display: none; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.prose > * + * { margin-top: 1em; }
+.prose > :first-child { margin-top: 0; }
+.footer-links a { min-width: 44px; justify-content: center; }
+.prose ul, .prose ol { padding-left: 1.25em; }
+.prose li + li { margin-top: .4em; }
+.prose .sources { list-style: none; padding: 0; font-size: 15px; }
+.prose .table-text td:last-child { text-align: left; white-space: normal; font: inherit; color: inherit; }
+.prose .table-text th:last-child { text-align: left; }
+.prose .table-text td:first-child { width: 42%; }
+
+/* hero entrance is authored per theme; it only runs when motion is welcome */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition-duration: .01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+}
+
+/* photos */
+.card-guide { overflow: hidden; }
+.card-media { display: block; overflow: hidden; margin: calc(-1 * var(--card-pad, 24px)) calc(-1 * var(--card-pad, 24px)) 8px; }
+.card-img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: transform 400ms var(--ease, ease-out); }
+.guide-photo { margin: 40px 0 0; max-width: 960px; overflow: hidden; border-radius: var(--photo-r, 12px); background: var(--photo-bg, #e9e9e9); }
+.guide-img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.photo-band { margin-top: 64px; }
+.photo-band img, .side-photo { width: 100%; height: auto; object-fit: cover; border-radius: var(--photo-r, 12px); background: var(--photo-bg, #e9e9e9); }
+.photo-band img { aspect-ratio: 21 / 9; }
+.side-photo { aspect-ratio: 4 / 3; margin-top: 32px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card-guide:hover .card-img { transform: scale(1.03); }
+}
+@media (max-width: 640px) {
+  .photo-band { margin-top: 40px; }
+  .photo-band img { aspect-ratio: 4 / 3; }
+  .guide-photo { margin-top: 24px; }
+  .guide-img { aspect-ratio: 3 / 2; }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "toilet-bowl-choke-singapore",
+    "title": "Toilet bowl choke: how to clear it and what a plumber charges",
+    "seo_title": "Toilet bowl choke in Singapore: how to clear it and plumber prices",
+    "description": "Clearing a toilet bowl choke in Singapore usually costs S$80 to S$200. How to clear it yourself, what a plumber does, and when the Town Council should fix it.",
+    "lead": "A plumber in Singapore usually charges S$80 to S$200 to clear a toilet bowl choke, and S$200 to S$450 if the pipe needs jetting. Many chokes can be cleared at home first. Here is how, and how to tell when it needs a plumber.",
+    "category": "Chokes",
+    "date": "2026-12-08",
+    "modified": "2026-12-08",
+    "wa_msg": "my toilet bowl is choked. My area is:",
+    "faq": [
+      [
+        "How much does it cost to clear a choked toilet in Singapore?",
+        "Usually S$80 to S$200 with a plunger or closet auger. Taking the bowl off to clear it costs about S$150 to S$300, and jetting a deep choke in the pipe about S$200 to S$450. Your price is confirmed on quote."
+      ],
+      [
+        "Can a choked toilet clear by itself?",
+        "Sometimes, if the blockage is toilet paper that softens in water. Wait an hour without flushing. Wet wipes, pads and objects will not dissolve and need clearing."
+      ],
+      [
+        "Is it safe to pour drain cleaner into a toilet?",
+        "It is best not to. Strong chemicals rarely shift a solid blockage, can damage older pipes and seals, and can splash back on whoever clears the toilet later."
+      ],
+      [
+        "Who pays if the main pipe is choked?",
+        "In HDB flats, the Town Council maintains the main sanitary pipes, and you maintain the branch pipes inside your flat. If several flats on the same stack are affected, call the Town Council first. In a condo, call the management."
+      ]
+    ],
+    "image_alt": "A toilet bowl in an HDB bathroom with a plunger and a drain auger on the floor beside it"
+  },
+  {
+    "slug": "water-heater-leaking-repair-or-replace",
+    "title": "Water heater leaking or not heating: repair or replace?",
+    "seo_title": "Water heater repair or replacement in Singapore: costs and signs",
+    "description": "What a leaking or cold water heater usually means, when to repair or replace it, typical Singapore prices, and which jobs need a PUB-licensed plumber.",
+    "lead": "Fixing a water heater in Singapore usually costs S$80 to S$250 when a part such as a valve, heating element or thermostat has failed. Replacing a storage heater costs about S$370 to S$700 installed. Whether to repair or replace depends on the tank.",
+    "category": "Water heaters",
+    "date": "2026-12-08",
+    "modified": "2026-12-08",
+    "wa_msg": "my water heater is leaking or not heating. My area is:",
+    "faq": [
+      [
+        "Can a leaking water heater tank be repaired?",
+        "Not reliably. A leak from a fitting or valve is usually a simple repair, but a leak from the tank body means the tank has corroded through and the heater needs replacing."
+      ],
+      [
+        "Do I need a licensed plumber to replace a water heater?",
+        "For an electric storage water heater, yes: PUB requires a licensed plumber. Installing an electric instant water heater does not need one. New wiring must be done by a licensed electrical worker."
+      ],
+      [
+        "How long does a water heater last?",
+        "Many storage heaters last around eight to ten years, depending on water use and how often they are serviced. An old heater that needs a major part is often worth replacing."
+      ],
+      [
+        "Should I switch off a heater that trips the power?",
+        "Yes. Leave it off at its switch until it has been checked. Repeated tripping usually points to a faulty heating element or wiring."
+      ]
+    ],
+    "image_alt": "A storage water heater mounted high on a bathroom wall, with water drops on the tank and a damp patch below"
+  },
+  {
+    "slug": "ceiling-leak-hdb",
+    "title": "Ceiling leak in an HDB flat: who pays and what the repair costs",
+    "seo_title": "Ceiling leak in HDB flat: who pays and repair cost in Singapore",
+    "description": "How ceiling leaks between HDB flats are shared between owners, how the source is found, the main repair methods and their typical Singapore prices.",
+    "lead": "In an HDB flat, a ceiling leak from the flat above is the shared responsibility of both owners, who agree on a contractor and split the cost. Repairs usually cost S$400 to S$1,000 for injection sealing, or S$2,000 to S$4,000 to re-waterproof the bathroom floor above.",
+    "category": "Leaks",
+    "date": "2026-12-15",
+    "modified": "2026-12-15",
+    "wa_msg": "I have a ceiling leak. My area is:",
+    "faq": [
+      [
+        "Who pays for a ceiling leak in an HDB flat?",
+        "HDB treats it as a shared responsibility of the upper and lower flat owners, who usually split the cost. Leaks from common property such as the roof or a common pipe are handled by the Town Council."
+      ],
+      [
+        "What if my upstairs neighbour will not cooperate?",
+        "Keep dated photos, put your request in writing, and contact your HDB branch. HDB can inspect and help the two owners work it out."
+      ],
+      [
+        "Is injection as good as re-waterproofing?",
+        "Injection costs less and avoids hacking the floor above, but re-waterproofing the bathroom floor is the more thorough fix. The right method depends on the cause and how bad the leak is."
+      ],
+      [
+        "When should the ceiling be repainted?",
+        "Only after the leak has been fixed and the ceiling has dried out completely, usually a few weeks. Painting a wet ceiling traps moisture and the stain comes back."
+      ]
+    ],
+    "image_alt": "A water-stained bathroom ceiling with peeling paint and a pail on the floor catching drips"
+  }
+]
