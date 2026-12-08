@@ -88,5 +88,275 @@
       ]
     ],
     "image_alt": "A water-stained bathroom ceiling with peeling paint and a pail on the floor catching drips"
+  },
+  {
+    "slug": "instant-vs-storage-water-heater",
+    "title": "Instant or storage water heater: price and installation cost",
+    "seo_title": "Instant vs storage water heater in Singapore: price and installation",
+    "description": "Instant or storage water heater for your Singapore flat: what each costs installed, which suits your bathroom, and which installations need a licensed plumber.",
+    "lead": "An instant water heater in Singapore usually costs S$150 to S$400 installed, and a storage water heater S$370 to S$700 installed. Instant heaters suit one shower point. Storage heaters suit rain showers, two bathrooms on one heater, and households that shower back to back.",
+    "category": "Water heaters",
+    "date": "2026-12-18",
+    "wa_msg": "I'd like a quote to install a water heater. Instant or storage, and my area:",
+    "faq": [
+      [
+        "How much does it cost to install a water heater in Singapore?",
+        "Usually S$150 to S$400 for an instant heater including the unit, and S$370 to S$700 for a storage heater including the unit. Labour alone for a like-for-like swap is about S$100 to S$200. Your price is confirmed on quote."
+      ],
+      [
+        "Is an instant or storage water heater cheaper to run?",
+        "For one person taking short showers, an instant heater usually uses less electricity because it only heats water as it flows. For a family, a well-insulated storage heater on a timer can cost about the same."
+      ],
+      [
+        "Can I change from a storage heater to an instant heater?",
+        "Yes. The tank is removed and an instant heater is fitted at the shower point. It may need a new power point, which must be done by a licensed electrical worker."
+      ],
+      [
+        "Does a water heater installation need a licensed plumber?",
+        "An electric storage water heater must be installed by a PUB-licensed plumber. An electric instant water heater does not need one, but its wiring still must be done by a licensed electrical worker."
+      ]
+    ],
+    "image_alt": "A white instant water heater mounted beside a shower in a tiled HDB bathroom",
+    "modified": "2026-12-18"
+  },
+  {
+    "slug": "floor-trap-choke",
+    "title": "Floor trap choke in the kitchen or bathroom: how to clear it and what it costs",
+    "seo_title": "Floor trap choke in Singapore: kitchen and bathroom, and plumber prices",
+    "description": "Why HDB kitchen and bathroom floor traps choke, how to clear a slow floor trap yourself, what a plumber charges in Singapore, and when the Town Council handles it.",
+    "lead": "A plumber in Singapore usually charges S$80 to S$180 to clear a choked floor trap, and S$200 to S$400 if the pipe below needs jetting. A slow floor trap can often be cleared at home first. If water backs up in more than one flat, the common stack is choked and the Town Council handles it.",
+    "category": "Chokes",
+    "date": "2026-12-22",
+    "wa_msg": "my floor trap is choked. Kitchen or bathroom, and my area:",
+    "faq": [
+      [
+        "How much does it cost to clear a floor trap choke?",
+        "Usually S$80 to S$180 for the floor trap and the short pipe below it, and S$200 to S$400 if the pipe needs high-pressure jetting. Your price is confirmed on quote."
+      ],
+      [
+        "Why does my kitchen floor trap keep choking?",
+        "Grease from the sink and washing machine sets in the pipe and traps food bits and lint. Running hot water after washing up, using a sink strainer and cleaning the trap cover every few weeks slows it down."
+      ],
+      [
+        "Who pays if the choke is in the common pipe?",
+        "The vertical common stack and the pipes outside your flat are maintained by the Town Council. If several flats on the same stack have water backing up, call the Town Council first."
+      ],
+      [
+        "Can I use drain cleaner on a floor trap?",
+        "Sparingly. Enzyme cleaners are fine for maintenance. Strong caustic cleaners rarely shift a solid grease plug and are unsafe if the trap is full of standing water."
+      ]
+    ],
+    "image_alt": "A stainless steel floor trap cover lifted from a tiled HDB kitchen floor beside a small bucket",
+    "modified": "2026-12-22"
+  },
+  {
+    "slug": "leaking-tap-repair",
+    "title": "Leaking or dripping tap: repair or replace, and what it costs",
+    "seo_title": "Leaking tap repair in Singapore: dripping tap fix and replacement cost",
+    "description": "Why taps drip or leak at the base, what you can check yourself, and what tap repair or replacement typically costs in Singapore.",
+    "lead": "Fixing a dripping tap in Singapore usually costs S$60 to S$120, because most drips come from a worn washer or cartridge. Replacing the whole tap costs S$80 to S$150 in labour plus the tap itself. A tap that leaks from the base or the wall behind it is a different problem and should be checked soon.",
+    "category": "Leaks",
+    "date": "2026-12-25",
+    "wa_msg": "my tap is leaking or dripping. Kitchen or bathroom, and my area:",
+    "faq": [
+      [
+        "How much does it cost to fix a dripping tap?",
+        "Usually S$60 to S$120 to replace a washer or cartridge, including the part. Replacing the whole tap costs S$80 to S$150 in labour, plus the tap. Your price is confirmed on quote."
+      ],
+      [
+        "Is a dripping tap worth fixing?",
+        "Yes. A steady drip wastes a surprising amount of water over a month and usually gets worse. The repair is quick and cheap compared with water damage at the base or wall."
+      ],
+      [
+        "Can I fix a dripping tap myself?",
+        "Often, if you can turn off the water at the valve below the sink or the flat's stop valve and you can find the right washer or cartridge. Mixer tap cartridges are brand-specific, so take the old one to the shop."
+      ],
+      [
+        "Why is water leaking from the wall behind my tap?",
+        "The leak is in the pipe or fitting inside the wall, not the tap. Turn the tap's supply off if you can and have it checked, because water inside the wall spreads into the plaster and tiles."
+      ]
+    ],
+    "image_alt": "A chrome mixer tap over a kitchen sink with a drop of water falling from the spout",
+    "modified": "2026-12-25"
+  },
+  {
+    "slug": "burst-pipe-leak-hdb",
+    "title": "Burst or leaking water pipe in an HDB flat: what to do and what it costs",
+    "seo_title": "Burst pipe and water pipe leak repair in Singapore HDB flats: cost",
+    "description": "What to do first when a water pipe bursts or leaks in your HDB flat, who is responsible for which pipe, and typical Singapore repair prices for exposed and concealed pipes.",
+    "lead": "Repairing a leaking exposed water pipe in Singapore usually costs S$100 to S$250. A concealed pipe inside a wall or floor costs S$300 to S$800 or more, because tiles must be hacked and replaced. If a pipe bursts, close your flat's main stop valve first, then call.",
+    "category": "Leaks",
+    "date": "2026-12-29",
+    "wa_msg": "I have a leaking or burst water pipe. Where it is, and my area:",
+    "faq": [
+      [
+        "What should I do first if a pipe bursts?",
+        "Close the main stop valve for your flat, usually near the water meter outside your door or in the kitchen. Switch off power to any socket or appliance near the water. Then mop up and call a plumber."
+      ],
+      [
+        "How much does it cost to repair a water pipe leak?",
+        "Usually S$100 to S$250 for an exposed pipe and S$300 to S$800 or more for a concealed one. Replacing the old pipes in a whole flat costs about S$1,500 to S$4,000. Your price is confirmed on quote."
+      ],
+      [
+        "Who pays for a leaking pipe in an HDB flat?",
+        "Pipes inside your flat, from the water meter onwards, are yours. The water meter and the supply up to it are PUB's, and the common pipes in the corridor and stack are the Town Council's."
+      ],
+      [
+        "How do I know if a pipe inside the wall is leaking?",
+        "Turn off every tap and watch the water meter. If the dial still moves, water is escaping somewhere. Damp patches, bubbling paint or loose tiles near pipe runs point to the spot."
+      ]
+    ],
+    "image_alt": "A wet patch spreading across HDB wall tiles below an exposed water pipe, with a towel on the floor",
+    "modified": "2026-12-29"
+  },
+  {
+    "slug": "low-water-pressure-hdb",
+    "title": "Low water pressure in an HDB flat: causes and fixes",
+    "seo_title": "Low water pressure in HDB flats: causes, fixes and who to call",
+    "description": "Why water pressure is low in your HDB flat, how to tell if it is your flat or the whole block, quick fixes, and typical Singapore plumber prices.",
+    "lead": "Low water pressure in an HDB flat is usually caused by a clogged tap aerator, a partly closed stop valve, or a fault in the block's booster pump. Clearing aerators and valves yourself is free; a plumber charges about S$60 to S$180 to find and fix a problem inside the flat. If the whole block is affected, report it to the Town Council.",
+    "category": "Pressure",
+    "date": "2027-01-01",
+    "wa_msg": "my water pressure is low. Which taps, and my area:",
+    "faq": [
+      [
+        "Why is my water pressure suddenly low?",
+        "If it dropped for the whole flat at once, check the main stop valve and ask a neighbour. A block-wide drop usually means a booster pump or tank issue, which the Town Council handles. If only one tap is weak, the aerator or its valve is usually clogged."
+      ],
+      [
+        "Who is responsible for low water pressure in HDB?",
+        "The Town Council maintains the rooftop tanks, booster pumps and common pipes. Pipes, valves and taps inside your flat are yours to maintain."
+      ],
+      [
+        "How much does a plumber charge to fix low water pressure?",
+        "Usually S$60 to S$180 to clean or replace aerators, shower heads, strainers or a faulty stop valve. Replacing corroded pipes costs more. Your price is confirmed on quote."
+      ],
+      [
+        "Can I install a booster pump in my HDB flat?",
+        "Check with HDB and the Town Council first. Pumps on the supply side are regulated, and most low-pressure problems in flats are fixed by clearing a blockage or a valve instead."
+      ]
+    ],
+    "image_alt": "A weak trickle of water from a chrome kitchen tap into a sink",
+    "modified": "2027-01-01"
+  },
+  {
+    "slug": "bidet-spray-installation",
+    "title": "Bidet spray installation: price and what to check first",
+    "seo_title": "Bidet spray and bidet seat installation in Singapore: price",
+    "description": "What it costs to install a bidet spray or an electric bidet seat in Singapore, what your toilet needs, and the checks that prevent leaks later.",
+    "lead": "Installing a bidet spray in Singapore usually costs S$60 to S$120 in labour, plus S$15 to S$60 for the spray set. An electric bidet seat costs S$80 to S$150 to install, plus the seat, and needs a power point near the toilet. Most HDB toilets can take either.",
+    "category": "Toilets",
+    "date": "2027-01-05",
+    "wa_msg": "I'd like a bidet spray or bidet seat installed. Which one, and my area:",
+    "faq": [
+      [
+        "How much does bidet installation cost in Singapore?",
+        "Usually S$60 to S$120 in labour for a handheld bidet spray, plus S$15 to S$60 for the set. Fitting an electric bidet seat costs S$80 to S$150, plus the seat. Your price is confirmed on quote."
+      ],
+      [
+        "Can I attach a bidet to my existing toilet?",
+        "Usually yes. A bidet spray connects to the cold water angle valve beside the toilet with a T-valve. A bidet seat replaces the toilet seat and fits most standard bowls, but check the bowl's length and the hole spacing first."
+      ],
+      [
+        "Does an electric bidet seat need a power point?",
+        "Yes. It needs a socket near the toilet, ideally with a cover suited to a wet area. Adding a new socket must be done by a licensed electrical worker."
+      ],
+      [
+        "Why does my bidet spray leak?",
+        "The usual causes are a worn washer in the hose, a cracked spray head, or a loose T-valve. Leaving the spray under pressure all day also wears it faster; close its valve after use if it has one."
+      ]
+    ],
+    "image_alt": "A chrome handheld bidet spray on a wall bracket beside a white toilet in a tiled bathroom",
+    "modified": "2027-01-05"
+  },
+  {
+    "slug": "toilet-cistern-leaking",
+    "title": "Toilet cistern leaking or running non-stop: causes and repair cost",
+    "seo_title": "Toilet cistern leaking or running in Singapore: causes and repair cost",
+    "description": "Why a toilet keeps running, refills by itself or leaks at the base, what you can check, and what a plumber charges in Singapore to fix the cistern.",
+    "lead": "Fixing a running or leaking toilet cistern in Singapore usually costs S$80 to S$180, because most problems come from a worn flush valve seal or a faulty inlet valve. A leak at the base of the bowl is different: it usually means a failed pan collar and costs S$150 to S$300 to fix.",
+    "category": "Toilets",
+    "date": "2027-01-12",
+    "wa_msg": "my toilet cistern keeps running or is leaking. My area is:",
+    "faq": [
+      [
+        "Why does my toilet keep running?",
+        "Usually the flush valve seal at the bottom of the cistern is worn and lets water trickle into the bowl, or the inlet valve does not shut off when the cistern is full. Both are cheap parts."
+      ],
+      [
+        "How much does it cost to fix a toilet cistern?",
+        "Usually S$80 to S$180 to replace the flush valve, inlet valve or flush button mechanism, including common parts. Concealed cisterns behind a wall panel cost more. Your price is confirmed on quote."
+      ],
+      [
+        "Is a running toilet a big problem?",
+        "It wastes water every hour, day and night, and shows up on your water bill. It rarely causes damage, but it is worth fixing soon."
+      ],
+      [
+        "Why is water leaking at the base of my toilet?",
+        "Water around the base after flushing usually means the pan collar, the seal between the bowl outlet and the floor pipe, has failed. It needs the bowl to be lifted and the collar replaced."
+      ]
+    ],
+    "image_alt": "The lid lifted off a white toilet cistern, showing the flush valve and inlet valve inside",
+    "modified": "2027-01-12"
+  },
+  {
+    "slug": "plumber-prices-singapore",
+    "title": "Plumber prices in Singapore: a typical price list",
+    "seo_title": "Plumber prices in Singapore: typical costs for common jobs",
+    "description": "Typical plumber prices in Singapore for chokes, leaks, taps, toilets and water heaters, what makes a quote go up, and how to get an accurate price before anyone comes.",
+    "lead": "Most small plumbing jobs in Singapore cost S$60 to S$250, including clearing a choke, fixing a tap or replacing a cistern part. Bigger jobs such as concealed pipe repairs or a new storage water heater cost S$300 to S$800. The table below lists typical prices by job.",
+    "category": "Prices",
+    "date": "2027-01-19",
+    "wa_msg": "I need a plumber. The problem, and my area:",
+    "faq": [
+      [
+        "How much does a plumber charge in Singapore?",
+        "Most small jobs cost S$60 to S$250, including the visit. Concealed pipe repairs, water heater replacements and toilet bowl replacements cost more. Your price is confirmed on quote."
+      ],
+      [
+        "Do plumbers charge a call-out or transport fee?",
+        "Some do, often S$30 to S$80, and deduct it if you go ahead with the job. Ask before the visit whether there is one and whether it is waived."
+      ],
+      [
+        "Why do plumbing quotes vary so much?",
+        "Quotes depend on what the plumber assumes the problem is. Sending clear photos and a short description beforehand narrows the range and avoids surprises on the day."
+      ],
+      [
+        "Which plumbing jobs need a licensed plumber?",
+        "PUB requires a licensed plumber for water service work, such as installing or replacing water pipes and electric storage water heaters. You can check a plumber's licence on PUB's website."
+      ]
+    ],
+    "image_alt": "A plumber's open toolbox with wrenches, tape and pipe fittings on a tiled bathroom floor",
+    "modified": "2027-01-19"
+  },
+  {
+    "slug": "toilet-bowl-replacement-pan-collar",
+    "title": "Toilet bowl replacement and pan collar: what it costs in an HDB flat",
+    "seo_title": "Toilet bowl replacement and pan collar in Singapore HDB: cost",
+    "description": "What it costs to replace a toilet bowl or a leaking pan collar in a Singapore HDB flat, how to choose a bowl that fits, and what to expect on the day.",
+    "lead": "Replacing a toilet bowl in an HDB flat usually costs S$200 to S$450 in labour and disposal, plus S$150 to S$800 for the new bowl. Replacing only the pan collar, the seal that stops leaks at the base, costs S$150 to S$300. Most jobs take two to four hours.",
+    "category": "Toilets",
+    "date": "2027-01-26",
+    "wa_msg": "I'd like a quote to replace a toilet bowl or pan collar. My area is:",
+    "faq": [
+      [
+        "How much does it cost to replace a toilet bowl in Singapore?",
+        "Usually S$200 to S$450 for labour and disposal, plus the bowl itself, which costs about S$150 to S$800 depending on brand and type. Your price is confirmed on quote."
+      ],
+      [
+        "What is a pan collar?",
+        "It is the rubber or plastic seal that joins the toilet bowl outlet to the floor pipe. When it fails, water and smells escape at the base of the toilet, especially after flushing."
+      ],
+      [
+        "Will a new toilet bowl fit my HDB bathroom?",
+        "It must match the floor pipe position, measured from the wall to the centre of the outlet, and whether your existing toilet has a floor or wall outlet. Measure before buying, or send a photo with the measurement."
+      ],
+      [
+        "How long before I can use a new toilet?",
+        "Usually a few hours, once the sealant around the base has set. Your plumber will tell you how long the product they use needs."
+      ]
+    ],
+    "image_alt": "A new white toilet bowl standing in a tiled HDB bathroom before fitting",
+    "modified": "2027-01-26"
   }
 ]
