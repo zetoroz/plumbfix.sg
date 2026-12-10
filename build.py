@@ -249,6 +249,8 @@ def build():
     shutil.copy(ROOT / "assets" / "favicon.svg", OUT / "favicon.svg")
     write("CNAME", SITE["domain"] + "\n")
     write(".nojekyll", "")
+    if SITE.get("indexnow_key"):  # IndexNow key file, verified by Bing at https://<domain>/<key>.txt
+        write(SITE["indexnow_key"] + ".txt", SITE["indexnow_key"])
 
     home = SITE["home"]
     latest = GUIDES[: SITE.get("home_guides", 3)]
